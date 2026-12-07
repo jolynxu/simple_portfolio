@@ -87,6 +87,8 @@ h1 {
   color: var(--muted);
 }
 
+.location .sep { margin: 0 4px; }
+
 nav { display: flex; gap: 10px; margin-top: 28px; }
 
 nav a {
