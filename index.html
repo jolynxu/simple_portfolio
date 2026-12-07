@@ -65,12 +65,9 @@
       <p class="location">
         <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
         New York, NY
-        <span class="sep" aria-hidden="true">·</span>
-        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.92a1 1 0 0 0-.02-1.84L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.83l8.57 3.91a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
-        CS @ Columbia
       </p>
       <div class="bio">
-        <p class="lede"><span class="prompt" aria-hidden="true">&gt;</span><span class="sr-only">I'm a sophomore studying Computer Science at Columbia.</span><span class="type" aria-hidden="true">I'm a sophomore studying <span class="cs">Computer Science</span> at Columbia.</span><span class="cursor" aria-hidden="true">_</span></p>
+        <p class="lede">I'm a sophomore studying <span class="cs">Computer Science</span> at Columbia.</p>
         <p>I'm interested in <strong>full-stack development</strong>, <strong>embedded systems</strong>, and <strong>robotics</strong>, but ultimately I love learning anything new.</p>
         <p>I was born and raised in Los Angeles, California. I love going to national parks, hiking, trying jasmine milk teas, annoying my sister's corgi, and making people laugh :-)</p>
       </div>
@@ -87,54 +84,72 @@
     </header>
 
     <section class="reveal" style="--delay: 1">
-      <div class="section-head">
-        <h2>Projects</h2>
-        <span class="count">05</span>
-      </div>
+      <h2>Projects</h2>
+      <a class="featured" href="https://github.com/jolynxu/bookmind">
+        <div class="preview" aria-hidden="true">
+          <div class="window">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <div class="panes">
+              <div class="page">
+                <span class="pg">p. 42</span>
+                <i style="--w: 94%"></i><i style="--w: 88%"></i><i class="hl" style="--w: 91%"></i><i class="hl" style="--w: 52%"></i><i style="--w: 96%"></i><i style="--w: 84%"></i><i style="--w: 90%"></i><i style="--w: 61%"></i>
+                <span class="audio"><b>&#9654;</b><em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em></span>
+              </div>
+              <div class="chat">
+                <span class="q">Why does the narrator leave home?</span>
+                <span class="a"><i style="--w: 100%"></i><i style="--w: 92%"></i><i style="--w: 58%"></i><span class="cite">p. 42</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="body">
+          <span class="top">
+            <span class="name">BookMind <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            <span class="year">2026</span>
+          </span>
+          <span class="desc">Read, listen to and ask questions about any PDF book, with OCR for scanned pages and answers that cite the page.</span>
+          <span class="tags">Next.js <span class="sep">·</span> FastAPI <span class="sep">·</span> PostgreSQL + pgvector <span class="sep">·</span> Celery <span class="sep">·</span> Tesseract OCR <span class="sep">·</span> Docker</span>
+        </div>
+      </a>
       <ul class="projects">
-        <li>
-          <a class="project" href="https://github.com/jolynxu/bookmind">
-            <span class="top">
-              <span class="name">bookmind <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              <span class="lang"><i class="dot python"></i>Python</span>
-            </span>
-            <span class="desc">Read, listen to and ask questions about any PDF book, with OCR for scanned pages and answers that cite the page.</span>
-          </a>
-        </li>
         <li>
           <a class="project" href="https://github.com/jolynxu/webcam-draw">
             <span class="top">
-              <span class="name">webcam-draw <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              <span class="lang"><i class="dot python"></i>Python</span>
+              <span class="name">Webcam Draw <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              <span class="year">2026</span>
             </span>
             <span class="desc">Draw on screen with hand movements tracked through your webcam.</span>
+            <span class="tags">Python <span class="sep">·</span> OpenCV <span class="sep">·</span> MediaPipe</span>
           </a>
         </li>
         <li>
           <a class="project" href="https://github.com/jolynxu/leetcode-logger">
             <span class="top">
-              <span class="name">leetcode-logger <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              <span class="lang"><i class="dot python"></i>Python</span>
+              <span class="name">LeetCode Logger <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              <span class="year">2026</span>
             </span>
             <span class="desc">A spaced-repetition logger for practicing and reviewing problems.</span>
+            <span class="tags">Python <span class="sep">·</span> Flask <span class="sep">·</span> pywebview</span>
           </a>
         </li>
         <li>
           <a class="project" href="https://github.com/jolynxu/focus-redirect">
             <span class="top">
-              <span class="name">focus-redirect <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              <span class="lang"><i class="dot javascript"></i>JavaScript</span>
+              <span class="name">Focus Redirect <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              <span class="year">2026</span>
             </span>
             <span class="desc">A Chrome/Firefox extension that blocks distracting sites.</span>
+            <span class="tags">JavaScript <span class="sep">·</span> WebExtensions API</span>
           </a>
         </li>
         <li>
           <a class="project" href="https://github.com/jolynxu/ascii-pomodoro">
             <span class="top">
-              <span class="name">ascii-pomodoro <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              <span class="lang"><i class="dot python"></i>Python</span>
+              <span class="name">ASCII Pomodoro <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              <span class="year">2026</span>
             </span>
             <span class="desc">An ASCII pomodoro timer that blocks apps while you focus.</span>
+            <span class="tags">Python <span class="sep">·</span> terminal graphics</span>
           </a>
         </li>
       </ul>
@@ -166,49 +181,13 @@
       label();
     })();
 
-    // intro line: types itself out once, underlines "Computer Science", then the cursor blinks
+    // underline "Computer Science" once the header has faded in
     (function () {
-      var type = document.querySelector('.lede .type');
-      var cursor = document.querySelector('.lede .cursor');
-      if (!type || !cursor) return;
-      var cs = type.querySelector('.cs');
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        cs.classList.add('drawn');
-        return;
-      }
-      var chars = [];
-      (function wrap(node) {
-        Array.prototype.slice.call(node.childNodes).forEach(function (n) {
-          if (n.nodeType === 3) {
-            var frag = document.createDocumentFragment();
-            n.textContent.split('').forEach(function (c) {
-              var span = document.createElement('span');
-              span.className = 'ch';
-              span.textContent = c;
-              frag.appendChild(span);
-              chars.push(span);
-            });
-            node.replaceChild(frag, n);
-          } else if (n.nodeType === 1) wrap(n);
-        });
-      })(type);
-      var csChars = cs.querySelectorAll('.ch');
-      var lastCs = csChars[csChars.length - 1];
-      type.classList.add('typing');
-      cursor.classList.add('solid');
-      type.insertBefore(cursor, type.firstChild);
-      var i = 0;
-      function step() {
-        var c = chars[i++];
-        c.classList.add('on');
-        c.parentNode.insertBefore(cursor, c.nextSibling);
-        if (c === lastCs) cs.classList.add('drawn');
-        if (i < chars.length) setTimeout(step, c.textContent === ' ' ? 15 : 25 + Math.random() * 35);
-        else cursor.classList.remove('solid');
-      }
-      setTimeout(step, 450);
+      var cs = document.querySelector('.lede .cs');
+      if (!cs) return;
+      var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      setTimeout(function () { cs.classList.add('drawn'); }, still ? 0 : 700);
     })();
-
   </script>
   <script src="space.js" defer></script>
 </body>
