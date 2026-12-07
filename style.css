@@ -191,6 +191,131 @@ footer {
   }
 }
 
+/* ---------- ascii space ---------- */
+#sky {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  color: var(--muted);
+}
+main { position: relative; z-index: 1; }
+#theme-toggle { z-index: 2; background: var(--bg); }
+
+.layer { position: absolute; inset: -30px; will-change: transform; }
+
+/* twinkling stars */
+.twinkle {
+  position: absolute;
+  line-height: 1;
+  opacity: var(--o);
+  animation: twinkle ease-in-out infinite;
+  transition: color .2s;
+}
+.twinkle.flare { color: var(--fg); text-shadow: var(--glow); }
+@keyframes twinkle {
+  0%, 100% { opacity: calc(var(--o) * 0.2); }
+  50%      { opacity: var(--o); }
+}
+
+/* shooting stars */
+.star {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  will-change: transform, opacity;
+}
+.trail {
+  position: absolute;
+  top: -0.5em;
+  font-size: 13px;
+  line-height: 1;
+  letter-spacing: 1px;
+  white-space: pre;
+}
+.trail.bright { font-size: 15px; }
+.trail.to-right { right: 0; transform-origin: 100% 50%; }
+.trail.to-left  { left: 0;  transform-origin: 0 50%; }
+.trail .head { color: var(--fg); text-shadow: var(--glow); }
+
+/* planet */
+.planet {
+  position: absolute;
+  right: 3vw;
+  bottom: 5vh;
+  margin: 0;
+  font: inherit;
+  font-size: 9px;
+  line-height: 1;
+  letter-spacing: 0;
+  opacity: .55;
+  animation: float 10s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50%      { transform: translateY(-12px) rotate(1deg); }
+}
+
+/* satellite */
+.satellite {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 11px;
+  white-space: pre;
+  opacity: .6;
+}
+.satellite b { font-weight: 400; color: var(--fg); animation: blink 1.6s steps(1) infinite; }
+@keyframes blink { 50% { opacity: .15; } }
+
+/* cubesat patrolling the edge of the screen */
+.cubesat {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: 0;
+  font: inherit;
+  font-size: 9px;
+  line-height: 1.05;
+  color: var(--muted);
+  opacity: .5;
+  will-change: transform;
+}
+.cubesat i { font-style: normal; transition: color .25s, text-shadow .25s; }            /* solar cells */
+.cubesat i.glint { color: var(--fg); text-shadow: var(--glow); }
+.cubesat b { font-weight: 400; color: var(--fg); text-shadow: var(--glow); animation: blink 2.4s steps(1) infinite; }
+.cubesat u { text-decoration: none; color: var(--fg); animation: lens 5s ease-in-out infinite; }  /* camera */
+@keyframes lens { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+
+.puff, .ping {
+  position: absolute;
+  top: 0;
+  left: 0;
+  line-height: 1;
+  white-space: pre;
+  will-change: transform, opacity;
+}
+.puff { font-size: 9px; }
+.ping { font-size: 10px; }
+
+@media (max-width: 760px) { .cubesat { display: none; } }
+
+/* glow only in dark mode */
+:root { --glow: none; }
+:root[data-theme="dark"] { --glow: 0 0 8px rgba(255, 255, 255, .45); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --glow: 0 0 8px rgba(255, 255, 255, .45); }
+}
+
+@media (max-width: 1200px) { .planet { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .twinkle, .planet { animation: none; }
+}
+
 /* ---------- small screens ---------- */
 @media (max-width: 480px) {
   main { padding-top: 96px; }
