@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jolyn Xu</title>
-  <meta name="description" content="Jolyn Xu, a CS sophomore at Columbia interested in full-stack development, embedded systems and robotics.">
+  <meta name="description" content="Jolyn Xu, a Computer Science sophomore at Columbia. Projects and contact.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jolynxu.com/">
   <meta property="og:title" content="Jolyn Xu">
-  <meta property="og:description" content="Jolyn Xu, a CS sophomore at Columbia interested in full-stack development, embedded systems and robotics.">
+  <meta property="og:description" content="Jolyn Xu, a Computer Science sophomore at Columbia. Projects and contact.">
   <meta property="og:image" content="https://jolynxu.com/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -20,175 +20,59 @@
   <meta name="twitter:image" content="https://jolynxu.com/og.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap">
   <link rel="stylesheet" href="style.css">
   <script>
     (function () {
+      var root = document.documentElement;
       var saved = localStorage.getItem('theme');
-      if (saved) document.documentElement.dataset.theme = saved;
+      if (saved) root.dataset.theme = saved;
+      root.classList.add('js');
     })();
   </script>
 </head>
 <body>
-  <div id="sky" aria-hidden="true">
-    <div class="layer far"></div>
-    <div class="layer near"></div>
-    <div class="layer planet-wrap">
-<pre class="planet">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢨⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀⣠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⣤⠤⢤⣀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠐⣿⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⠴⠒⢋⣉⣀⣠⣄⣀⣈⡇
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠄⠀⠀⠀⠀⠀⠀⠀⠀⣸⡆⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⢀⠀⠀⠀⠀⠀⣠⣴⣾⣯⠴⠚⠉⠉⠀⠀⠀⠀⣤⠏⣿
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⣄⠀⠀⠀⠀⠀⠀⡿⡇⠁⠀⠀⠀⠀⠀⠀⠀⡀⠂⠀⠀⠀⠀⣠⣴⡿⠿⢛⠁⠁⣸⠀⠀⠀⠀⠀⣤⣾⠵⠚⠁
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠱⢄⠀⠀⣠⠀⡇⢧⠀⠀⠀⠀⠀⠀⠖⠁⠀⠀⠀⣠⣴⠿⠋⠁⠀⠀⠀⠀⠘⣿⠀⣀⡠⠞⠛⠁⠂⠁⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡈⣻⡦⣞⡿⣷⠸⣄⣠⢶⡟⠁⠀⠀⠀⣀⣴⠟⠋⠁⠀⠀⠀⠀⠐⠠⡤⣾⣙⣶⡶⠃⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣂⡷⠰⣔⣾⣖⣾⡷⢿⣀⣀⣀⣤⢾⣋⠁⠀⠀⠀⣀⢀⣀⣀⣀⣀⠀⢀⢿⠑⠃⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠠⡦⠴⠴⠤⠦⠤⠤⠤⠤⠤⠴⠶⢾⣽⣙⠒⢺⣿⣿⣿⣿⢾⠶⣧⡼⢏⠑⠚⠋⠉⠉⡉⡉⠉⠉⠹⠈⠁⠉⠀⠨⢾⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⠀⠀⠀⠂⠐⠀⠀⠀⠈⣇⡿⢯⢻⣟⣇⣷⣞⡛⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣆⠀⠀⠀⠀⢠⡷⡛⣛⣼⣿⠟⢙⣧⠇⡄⠀⠀⠀⠀⠀⠀⠰⡆⠀⠀⠀⠀⢠⣾⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣴⢶⠏⠉⠀⠀⠀⠀⠀⠿⢠⣴⡟⡗⡾⡒⡿⠯⢏⡅⠀⠀⠀⠀⣀⢀⣠⣧⣀⣀⠀⠀⠀⠚⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⣠⢴⣿⠟⠁⠀⠀⠀⠀⠀⠀⠀⣠⣷⢿⣫⡽⡿⠿⠗⢷⠀⠀⠑⣗⡀⠀⠀⠀⠈⠙⣿⢭⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⢀⡴⢏⡵⠛⠀⠀⠀⠀⠀⠀⠀⣀⣴⠞⠛⠀⠰⡟⣿⠀⡌⠀⠀⠀⠀⠀⠀⠁⠢⡀⠀⠀⠂⢿⠘⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⣀⣼⠛⣲⡏⠁⠀⠀⠀⠀⠀⢀⣠⡾⠋⠉⠀⠀⠀⠀⣧⡟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠣⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⡴⠟⠀⢰⡯⠄⠀⠀⠀⠀⣠⢴⠟⠉⠀⠀⠀⠀⠀⠀⠀⠘⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⡾⠁⠁⠀⠘⠧⠤⢤⣤⠶⠏⠙⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠘⣇⠂⢀⣀⣀⠤⠞⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠈⠉⠉⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</pre>
-    </div>
-  </div>
-  <button id="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
-
   <main>
-    <header class="reveal">
-      <h1>Jolyn Xu</h1>
-      <p class="location">
-        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-        New York, NY
-      </p>
-      <div class="bio">
-        <p class="lede">I'm a sophomore studying <span class="cs">Computer Science</span> at Columbia.</p>
-        <p>I'm interested in <strong>full-stack development</strong>, <strong>embedded systems</strong>, and <strong>robotics</strong>, but ultimately I love learning anything new.</p>
-        <p>I was born and raised in Los Angeles, California. I love going to national parks, hiking, trying jasmine milk teas, annoying my sister's corgi, and making people laugh :-)</p>
+    <header class="top reveal" style="--i: 0">
+      <div class="who">
+        <div>
+          <h1>Jolyn Xu</h1>
+          <p class="role">New York, NY</p>
+        </div>
       </div>
-      <nav>
-        <a href="https://github.com/jolynxu">
-          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
-          github
-        </a>
-        <a href="mailto:jmx2003@columbia.edu">
-          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
-          email
-        </a>
+      <nav class="icons" aria-label="Links">
+        <a href="https://github.com/jolynxu" aria-label="GitHub"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+        <a href="mailto:xu.jolyn@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.6 6.4c5.4-.6 11.4-.7 16.8-.2.6 4 .5 8.6 0 12-5.6.4-11.2.4-16.6 0-.6-4-.6-7.8-.2-11.8z"/><path d="M4 7c2.6 2.4 5.2 4.6 8 6.6 2.8-2 5.6-4.2 8.2-6.8"/></svg></a>
+        <button id="theme-toggle" type="button" aria-label="Toggle light and dark mode"></button>
       </nav>
     </header>
 
-    <section class="reveal" style="--delay: 1">
-      <h2>Projects</h2>
-      <a class="featured" href="https://github.com/jolynxu/bookmind">
-        <div class="preview" aria-hidden="true">
-          <div class="window">
-            <div class="bar"><i></i><i></i><i></i></div>
-            <div class="panes">
-              <div class="page">
-                <span class="pg">p. 42</span>
-                <i style="--w: 94%"></i><i style="--w: 88%"></i><i class="hl" style="--w: 91%"></i><i class="hl" style="--w: 52%"></i><i style="--w: 96%"></i><i style="--w: 84%"></i><i style="--w: 90%"></i><i style="--w: 61%"></i>
-                <span class="audio"><b>&#9654;</b><em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em></span>
-              </div>
-              <div class="chat">
-                <span class="q">Why does the narrator leave home?</span>
-                <span class="a"><i style="--w: 100%"></i><i style="--w: 92%"></i><i style="--w: 58%"></i><span class="cite">p. 42</span></span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="body">
-          <span class="top">
-            <span class="name">BookMind <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-            <span class="year">2026</span>
-          </span>
-          <span class="desc">Read, listen to and ask questions about any PDF book, with OCR for scanned pages and answers that cite the page.</span>
-          <span class="tags">Next.js <span class="sep">·</span> FastAPI <span class="sep">·</span> PostgreSQL + pgvector <span class="sep">·</span> Celery <span class="sep">·</span> Tesseract OCR <span class="sep">·</span> Docker</span>
-        </div>
-      </a>
-      <ul class="projects">
-        <li>
-          <a class="project" href="https://github.com/jolynxu/webcam-draw">
-            <span class="top">
-              <span class="name">Webcam Draw <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              <span class="year">2026</span>
-            </span>
-            <span class="desc">Draw on screen with hand movements tracked through your webcam.</span>
-            <span class="tags">Python <span class="sep">·</span> OpenCV <span class="sep">·</span> MediaPipe</span>
-          </a>
-        </li>
-        <li>
-          <a class="project" href="https://github.com/jolynxu/leetcode-logger">
-            <span class="top">
-              <span class="name">LeetCode Logger <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              <span class="year">2026</span>
-            </span>
-            <span class="desc">A spaced-repetition logger for practicing and reviewing problems.</span>
-            <span class="tags">Python <span class="sep">·</span> Flask <span class="sep">·</span> pywebview</span>
-          </a>
-        </li>
-        <li>
-          <a class="project" href="https://github.com/jolynxu/focus-redirect">
-            <span class="top">
-              <span class="name">Focus Redirect <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              <span class="year">2026</span>
-            </span>
-            <span class="desc">A Chrome/Firefox extension that blocks distracting sites.</span>
-            <span class="tags">JavaScript <span class="sep">·</span> WebExtensions API</span>
-          </a>
-        </li>
-        <li>
-          <a class="project" href="https://github.com/jolynxu/ascii-pomodoro">
-            <span class="top">
-              <span class="name">ASCII Pomodoro <svg class="arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-              <span class="year">2026</span>
-            </span>
-            <span class="desc">An ASCII pomodoro timer that blocks apps while you focus.</span>
-            <span class="tags">Python <span class="sep">·</span> terminal graphics</span>
-          </a>
-        </li>
+    <p class="hello reveal" style="--i: 1">hi! i'm a sophomore studying computer science at columbia.</p>
+    <p class="bio reveal" style="--i: 2">I was born and raised in Los Angeles, California. I love going to national parks, hiking, trying jasmine milk teas, annoying my sister's corgi, and making people laugh :-)</p>
+
+    <section>
+      <h2 class="reveal">Projects</h2>
+      <ul class="table">
+        <li class="reveal"><a href="https://github.com/jolynxu/bookmind"><span class="c1 name" data-text="BookMind">BookMind</span><span class="c2">read, listen to and ask questions about PDFs<span class="stack">Next.js · FastAPI · PostgreSQL + pgvector · Celery · Tesseract OCR · Docker</span></span></a></li>
+        <li class="reveal"><a href="https://github.com/jolynxu/webcam-draw"><span class="c1 name" data-text="Webcam Draw">Webcam Draw</span><span class="c2">draw on screen with hand movements<span class="stack">Python · OpenCV · MediaPipe</span></span></a></li>
+        <li class="reveal"><a href="https://github.com/jolynxu/leetcode-logger"><span class="c1 name" data-text="LeetCode Logger">LeetCode Logger</span><span class="c2">spaced-repetition practice logger<span class="stack">Python · Flask · pywebview</span></span></a></li>
+        <li class="reveal"><a href="https://github.com/jolynxu/focus-redirect"><span class="c1 name" data-text="Focus Redirect">Focus Redirect</span><span class="c2">browser extension that blocks distractions<span class="stack">JavaScript · WebExtensions API</span></span></a></li>
+        <li class="reveal"><a href="https://github.com/jolynxu/ascii-pomodoro"><span class="c1 name" data-text="ASCII Pomodoro">ASCII Pomodoro</span><span class="c2">terminal pomodoro timer that blocks apps<span class="stack">Python · terminal graphics</span></span></a></li>
       </ul>
     </section>
 
-    <footer class="reveal" style="--delay: 2">© 2026 Jolyn Xu</footer>
+    <section>
+      <h2 class="reveal">Say hi</h2>
+      <ul class="table">
+        <li class="reveal"><a href="mailto:xu.jolyn@gmail.com"><span class="c1">Email</span><span class="c2">xu.jolyn@gmail.com</span></a></li>
+        <li class="reveal"><a href="https://github.com/jolynxu"><span class="c1">GitHub</span><span class="c2">github.com/jolynxu</span></a></li>
+      </ul>
+    </section>
+
+
+    <footer class="reveal">© 2026 Jolyn Xu</footer>
   </main>
 
-  <script>
-    (function () {
-      var root = document.documentElement;
-      var btn = document.getElementById('theme-toggle');
-      var mq = window.matchMedia('(prefers-color-scheme: dark)');
-      function current() { return root.dataset.theme || (mq.matches ? 'dark' : 'light'); }
-      var sun = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
-      var moon = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
-      function label() {
-        var dark = current() === 'dark';
-        btn.innerHTML = dark ? sun : moon;
-        btn.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
-      }
-      btn.addEventListener('click', function () {
-        var next = current() === 'dark' ? 'light' : 'dark';
-        root.dataset.theme = next;
-        localStorage.setItem('theme', next);
-        label();
-      });
-      mq.addEventListener('change', label);
-      label();
-    })();
-
-    // underline "Computer Science" once the header has faded in
-    (function () {
-      var cs = document.querySelector('.lede .cs');
-      if (!cs) return;
-      var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      setTimeout(function () { cs.classList.add('drawn'); }, still ? 0 : 700);
-    })();
-  </script>
-  <script src="space.js" defer></script>
+  <script src="main.js" defer></script>
 </body>
 </html>
