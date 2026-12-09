@@ -1,10 +1,9 @@
-// Theme toggle (a circle of the new theme grows from the button), soft
-// blur-in reveals and project names that unscramble on hover.
+// Theme toggle (a circle of the new theme grows from the button) and soft
+// blur-in reveals.
 // Motion is skipped under reduced motion.
 (function () {
   var root = document.documentElement;
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   var INK = 'fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"';
 
   /* ---------- theme toggle ---------- */
@@ -49,29 +48,4 @@
     }, { threshold: 0.1 });
     reveals.forEach(function (el) { io.observe(el); });
   }
-
-  if (!fine || still) return;
-
-  /* ---------- project names unscramble on hover ---------- */
-  var GLYPHS = 'abcdefghijklmnopqrstuvwxyz';
-  document.querySelectorAll('.table a').forEach(function (row) {
-    var el = row.querySelector('.name');
-    if (!el) return;
-    var text = el.dataset.text;
-    var timer = null;
-    row.addEventListener('mouseenter', function () {
-      if (!el.style.minWidth) el.style.minWidth = el.getBoundingClientRect().width + 'px';
-      var frame = 0, total = 12;
-      clearInterval(timer);
-      timer = setInterval(function () {
-        frame++;
-        var done = Math.floor(text.length * frame / total);
-        el.textContent = text.split('').map(function (ch, i) {
-          if (i < done || ch === ' ') return ch;
-          return GLYPHS[Math.floor(Math.random() * GLYPHS.length)];
-        }).join('');
-        if (frame >= total) { clearInterval(timer); el.textContent = text; }
-      }, 30);
-    });
-  });
 })();
